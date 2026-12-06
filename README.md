@@ -28,10 +28,4 @@ Run `demo.m` in MATLAB. It recovers a 100 × 100 matrix of rank r = 5 and condit
 
 Outputs are the recovered matrix, the number of iterations, the cumulative runtime and the relative error ‖X − X_true‖_F / ‖X_true‖_F after the spectral initialization and each iteration.
 
-## Files
-
-```
-demo.m            minimal example
-RGN.m   RGN algorithm
-```
 
